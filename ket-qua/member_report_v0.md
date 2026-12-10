@@ -1,6 +1,6 @@
 # Báo cáo điểm yếu v0 · Nhóm N26
 
-> **Dữ liệu một phần.** Mới có lượt K1 của L4 (1/10 lượt kiểm vòng 1). "Chưa kiểm" nghĩa là chưa ai kiểm phần đó, không phải không có lỗi. Chưa thành viên nào chốt mục tiêu cải thiện.
+> **Dữ liệu một phần.** Mới có lượt K1 của L4 (1/10 lượt kiểm vòng 1). "Chưa kiểm" nghĩa là chưa ai kiểm phần đó, không phải không có lỗi. Mới 1/5 thành viên (VU) chốt mục tiêu cải thiện.
 
 Nguồn: `audit_log_r1.csv` (47 dòng: 47 dòng lượt 2, 0 dòng lượt 3), lịch `schedule.csv`.
 Mẫu số "10 hộp": số hộp trong `r<vòng>_L<n>_T.csv` trong 50 m, giữ nguyên ở hai vòng.
@@ -28,7 +28,7 @@ Chưa tính được: chưa có lượt K2 nào.
 | TA |  |  |  | — | — |
 | DG |  |  |  | — | — |
 | DU |  |  |  | — | — |
-| VU |  |  |  | — | — |
+| VU | Lượt tác giả L4 còn 9 lỗi do tác giả trên 88 hộp: E6 hộp ma 3, E8 che khuất 3, E7 lệch tâm 2, E1 ngược đầu 1 | Trước khi Save: mở camera cho từng hộp để xóa hộp không có vật, đặt cờ occluded, xác nhận đầu xe; kiểm tâm ở view Top | `tg_10hop` | 1,02 | 0,5 |
 | TH |  |  |  | — | — |
 
 ## Lỗi lặp lại (mới tính trên L4) → đề xuất đổi quy tắc đã gửi
