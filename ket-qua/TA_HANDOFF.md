@@ -2,7 +2,7 @@
 
 ## Phần đã chuẩn bị
 
-- `session.md`: N26, seed D20-AI20K và vai; chưa có danh sách coach nên chưa chốt hash.
+- `session.md`: N26, seed D20-AI20K và vai; đã chốt 30 frame theo seed với sự đồng ý của coach; SHA256 trong session.md.
 - `TEAM.md`: giữ bí danh và phân công của nhóm.
 - `checks_ta.py`: 3 luật starter + `rule_center_offset` cho E7. DG lấy hàm này ghép vào `checks.py` chung; đây chưa phải bộ ≥6 luật cuối cùng.
 - `scripts/prepare_ta_session.py`: kiểm 30 frame hợp lệ, tồn tại trong dữ liệu, gọi công cụ gốc để tạo hai lịch và ghi SHA256 theo chuẩn LF của `session.py`.
@@ -12,7 +12,7 @@
 
 Tâm cụm điểm là trung bình XY của các điểm hữu hạn nằm trong cuboid xoay; đo khoảng cách Euclid trên mặt phẳng đất. Ngưỡng >0,30 m, sai số tính toán 1e-9 m; không lấy độ lệch Z để tránh nhầm phân bố điểm theo chiều cao với lệch tâm ngang. Không có điểm thì không kết luận E7; R_PTS đã gắn cờ ít điểm. Điểm che khuất, mặt xe nhìn thấy và điểm nền có thể làm tâm điểm lệch dù hộp đúng: phải soi camera/BEV trước khi sửa. Nếu coach yêu cầu khoảng cách 3D hoặc cách tách cụm khác, thống nhất lại trước khi dùng số đo.
 
-## Khi nhận danh sách chính thức
+## Danh sách đã chốt với sự đồng ý của coach
 
 Chạy từ gốc repo bằng Python có NumPy:
 
@@ -33,6 +33,6 @@ Slide 2: sơ đồ T → K1 → K2, bảng lịch hai vòng theo TEAM.md, mỗi 
 
 ## Kiểm hồ sơ
 
-Chạy `python -m labkit --checkpoint round-1`, `qc`, rồi `submit`. Kết quả hiện chưa thể đạt vì thiếu lịch, snapshot, audit và hồ sơ của các thành viên khác. Các file thiếu phải được bổ sung từ thực hành, không tạo dữ liệu giả để vượt kiểm tra.
+Chạy `python -m labkit --checkpoint round-1`, `qc`, rồi `submit`. Kết quả hiện chưa thể đạt vì thiếu snapshot, audit và hồ sơ của các thành viên khác. Các file thiếu phải được bổ sung từ thực hành, không tạo dữ liệu giả để vượt kiểm tra.
 
 Fork/collaborator, commit/push và nộp LMS cần thực hiện sau khi hồ sơ được kiểm. Yêu cầu làm lab này chưa phải lệnh mời người khác hay đăng bài lên LMS.

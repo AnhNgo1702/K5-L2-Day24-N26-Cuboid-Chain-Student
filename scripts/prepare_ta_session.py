@@ -1,4 +1,4 @@
-"""Create both official schedules only from coach-supplied frame IDs."""
+"""Create both schedules from coach-supplied or coach-approved frame IDs."""
 import argparse
 import hashlib
 from pathlib import Path
@@ -15,7 +15,7 @@ def main():
     root = Path(__file__).resolve().parents[1]
     frames = args.frames.read_text(encoding='utf-8-sig').split()
     if len(frames) != 30 or len(set(frames)) != 30:
-        parser.error('Can dung 30 frame khac nhau theo thu tu coach cap')
+        parser.error('Can dung 30 frame khac nhau theo thu tu da duoc thong nhat')
     for frame in frames:
         match = re.fullmatch(r's(\d{2})f(\d{2})', frame)
         if not match:
@@ -36,8 +36,8 @@ def main():
     digest = hashlib.sha256(('\n'.join(frames) + '\n').encode()).hexdigest()
     session = out / 'session.md'
     text = session.read_text(encoding='utf-8')
-    text = re.sub(r'(?m)^- Danh sách 30 frame theo thứ tự coach cấp:.*$',
-                  '- Danh sách 30 frame theo thứ tự coach cấp: `' + ' '.join(frames) + '`.', text)
+    text = re.sub(r'(?m)^- Danh sách 30 frame[^\n]*$',
+                  '- Danh sách 30 frame theo thứ tự đã thống nhất: `' + ' '.join(frames) + '`.', text)
     text = re.sub(r'(?m)^- SHA256 danh sách frame:.*$',
                   '- SHA256 danh sách frame: `' + digest + '`.', text)
     text = text.replace('Lịch hai vòng: chờ danh sách;', 'Lịch hai vòng: đã tạo từ danh sách cung cấp;')
