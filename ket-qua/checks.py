@@ -1,6 +1,7 @@
 """Flag cuboids for review using a local VF point cloud and a snapshot CSV.
 
-Nhóm N26 · Day 24. Ba luật mẫu (R_DAY, R_SIZE, R_PTS) + năm luật của nhóm:
+Nhóm N26 · Day 24. Ba luật mẫu (R_DAY, R_SIZE, R_PTS) + sáu luật của nhóm:
+  R_CENTER_OFFSET (E7) tâm XY cụm điểm trong hộp lệch tâm hộp > 0,30 m (TA)
   R_NGUOC_DAU (E1)  hộp quay ngược so với mọi xe cùng làn/hàng đỗ gần đó
   R_LECH_HUONG (E1) trục dài của cụm điểm lệch yaw hộp > 30°
   R_TRUNG (E6)      hai hộp cùng frame chồng nhau BEV-IoU > 0,3
@@ -98,6 +99,10 @@ LECH_HUONG_DEG = 30.0        # khớp ngưỡng E1 "lệch hướng" và ngưỡ
 LECH_HUONG_MIN_PTS = 30
 LECH_HUONG_ELONGATION = 3.0  # tỉ số trị riêng PCA, chỉ tin trục khi cụm điểm đủ dài
 LECH_HUONG_SPAN = (0.5, 1.2)  # độ dài cụm điểm theo trục chính so với chiều dài hộp
+# R_CENTER_OFFSET (TA): tắt mặc định. Thử trên nhãn đúng Day 14, tâm cụm điểm lệch tâm hộp
+# trung vị ~1,0 m vì LiDAR chỉ thấy mặt gần của xe, nên luật cờ 121/132 hộp đúng (92%).
+# Bật lại (True) chỉ khi nhóm thống nhất và ghi lý do vào script_report.md.
+USE_CENTER_OFFSET = False
 EGO_RADIUS = 3.0             # m, bỏ qua hộp sát xe thu (điểm của chính xe thu)
 TRUNG_IOU = 0.3
 MA_DAT_ABOVE = 0.3           # m trên mặt đường
@@ -236,7 +241,25 @@ def rule_ma_dat(box, ctx):
     return ["E6"] if len(above) < MA_DAT_MIN_ABOVE_PTS else []
 
 
-# (DG viết, TA kiểm lại) E7 lệch tâm / E3 hộp nhỏ: nhiều điểm vật nằm ngay ngoài mép hộp
+# TA viết (ghép nguyên văn từ checks_ta.py) · E7 tâm cụm điểm lệch tâm hộp > 0,30 m
+def rule_center_offset(box, ctx):
+    """TA/E7: horizontal point centroid is more than 0.30 m from box center.
+
+    This is a review flag, not an automatic correction. Occlusion, road returns
+    and visible surfaces can bias the centroid. Empty/invalid clouds abstain.
+    """
+    if not USE_CENTER_OFFSET:
+        return []
+    points = ctx.points_in_box(box)
+    points = points[np.isfinite(points[:, :3]).all(axis=1)]
+    if len(points) == 0:
+        return []
+    center = np.mean(points[:, :2], axis=0)
+    offset = math.hypot(float(center[0]) - box["x"], float(center[1]) - box["y"])
+    return ["E7"] if offset > 0.30 + 1e-9 else []
+
+
+# (DG viết) E7 lệch tâm / E3 hộp nhỏ: nhiều điểm vật nằm ngay ngoài mép hộp
 def rule_lech_tam(box, ctx):
     inside, floor = _object_points(box, ctx)
     if len(inside) < 5:
