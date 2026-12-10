@@ -1,0 +1,48 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L4,s04f02,10235,Car,VU,TH,2,E8,nhe,co,PL,R-N26-01: hang rao vang che >= 30% than xe o cam06.
+1,L4,s04f02,10241,Car,VU,TH,2,E3,chinh,co,PL,R-N26-06: mo rong khung 4.11x1.81 -> 4.45x1.92m gom 55 diem tran 2 dau.
+1,L4,s04f02,10241,Car,VU,TH,2,E2,chinh,co,PL,R-N26-04: day lo lung +0.51m so voi mat duong g=-1.49m.
+1,L4,s04f02,10244,Car,VU,TH,2,E8,nhe,co,PL,R-N26-01: 2 nguoi di bo + xe truoc che >= 30% xe o cam08.
+1,L4,s04f02,10245,Car,VU,TH,2,E2,chinh,co,PL,R-N26-04: day lo lung +0.37m so voi mat duong g=-1.34m.
+1,L4,s04f02,10247,Car,VU,TH,2,E8,nhe,co,PL,R-N26-01: nguoi di bo che >= 25% than xe o cam08.
+1,L4,s04f02,10248,Car,VU,TH,2,E6,chinh,co,PL,R-N26-02: xe dap chia se do khong nguoi lai gan nham Car (27 diem).
+1,L4,s04f02,10250,Pedestrian,VU,TH,2,E7,chinh,co,T,R-N26-06: dich tam -0.23m theo Y va mo w=0.78m om tron 8 diem v-.
+1,L4,s04f02,10251,Car,VU,TH,2,E6,chinh,co,T,R-N26-02: hop ma gan tren bien bao cong trinh 'Jianye Rd' (E6).
+1,L4,s04f25,10254,Car,VU,TH,2,E8,nhe,co,PL,R-N26-01: cot den + hang rao vang che >= 25% xe o cam06.
+1,L4,s04f25,10259,Car,VU,TH,2,E7,chinh,co,PL,R-N26-06: dich tam -0.29m theo Y (38.74 -> 38.45) om 9 diem duoi.
+1,L4,s04f25,10263,Car,VU,TH,2,E2,chinh,co,PL,R-N26-04: day lo lung +0.32m so voi mat duong g=-2.02m.
+1,L4,s04f25,10263,Car,VU,TH,2,E8,nhe,co,PL,R-N26-01: cot bien bao che >= 30% dau xe o cam05.
+1,L4,s04f25,10264,Car,VU,TH,2,E1,nang,co,T,R-N26-03: dau xe BMW quay nguoc 180 deg (yaw 90.9 -> 270.9 deg).
+1,L4,s04f25,10264,Car,VU,TH,2,E7,chinh,co,T,R-N26-06: dich tam -0.35m theo Y va tang l=4.25m om 31 diem dau xe.
+1,L4,s04f25,10265,Car,VU,TH,2,E6,chinh,co,PL,"R-N26-02: hop ma gan tren hang rao vang y=17.0m, khong co xe (E6)."
+1,L4,s04f25,10266,Car,VU,TH,2,E7,chinh,co,PL,R-N26-06: dich tam +0.45m theo X (-26.15 -> -25.70) om tron phan dau sedan toi (26 diem u+).
+1,L4,s04f25,10266,Car,VU,TH,2,E8,nhe,co,PL,R-N26-01: hang rao vang + xe trang #10261 che >= 50% xe o cam08/09.
+1,L4,s04f25,10271,Car,VU,TH,2,E7,chinh,co,PL,"R-N26-06: dich tam (-26.80,28.67) -> (-27.15,28.55) va l=4.20m dung tam SUV."
+1,L4,s04f25,10271,Car,VU,TH,2,E2,chinh,co,PL,R-N26-04: day lo lung +0.34m so voi mat duong g=-1.26m.
+1,L4,s04f25,10271,Car,VU,TH,2,E8,nhe,co,PL,R-N26-01: xe trang #10261 che >= 50% than SUV o cam08/09.
+1,L4,s04f25,10272,Pedestrian,VU,TH,2,E6,chinh,co,T,R-N26-02: hop ma Pedestrian tren goc hang rao vang (E6).
+1,L4,s04f26,10276,Car,VU,TH,2,E8,nhe,co,T,R-N26-01: hang rao vang che >= 30% xe o cam05.
+1,L4,s04f26,10280,Car,VU,TH,2,E8,nhe,co,PL,R-N26-01: hang rao vang + xe #10282 che >= 40% xe o cam06.
+1,L4,s04f26,10288,Car,VU,TH,2,E8,nhe,co,PL,R-N26-01: hang rao vang + xe #10282 che >= 50% xe o cam06.
+1,L4,s04f26,10289,Car,VU,TH,2,E1,nang,co,PL,R-N26-03: xe di ngang quay nguoc 180 deg (yaw 179.2 -> 359.2 deg).
+1,L4,s04f26,10290,Car,VU,TH,2,E6,chinh,co,PL,R-N26-02: hop ma lo lung z=+0.94m tren noc nha cho (E6).
+1,L4,s04f31,10294,Car,VU,TH,2,E8,nhe,co,T,R-N26-01: hang rao vang che >= 40% xe o cam05.
+1,L4,s04f31,10297,Car,VU,TH,2,E2,chinh,co,PL,R-N26-04: day lo lung +0.34m so voi mat duong g=-1.81m.
+1,L4,s04f31,10297,Car,VU,TH,2,E8,nhe,co,PL,R-N26-01: xe BMW #10299 che >= 30% xe o cam08.
+1,L4,s04f32,10305,Car,VU,TH,2,E8,nhe,co,T,R-N26-01: hang rao vang che >= 35% xe o cam05.
+1,L4,s04f32,10307,Car,VU,TH,2,E1,nang,co,PL,"R-N26-03: den hau quay ve xe thu, dau xe quay nguoc (yaw 97.1 -> 277.1 deg)."
+1,L4,s04f32,10308,Car,VU,TH,2,E1,nang,co,PL,"R-N26-03: den hau quay ve xe thu, dau xe quay nguoc (yaw 97.2 -> 277.2 deg)."
+1,L4,s04f36,10310,Car,VU,TH,2,E8,nhe,co,PL,R-N26-01: hang rao vang che >= 30% than xe o cam05.
+1,L4,s04f36,10318,Car,VU,TH,2,E6,chinh,co,T,R-N26-02: hop ma gan tren hang rao vang ben xe Jeep #10314 (E6).
+1,L4,s04f36,10320,Car,VU,TH,2,E1,nang,co,PL,"R-N26-03: SUV xam den hau quay ve xe thu, dau quay nguoc (yaw 90.3 -> 270.3 deg)."
+1,L4,s04f02,,Truck,VU,TH,2,E5,nang,co,PL,"R-N26-02: bo sot xe tai thung lung trang tai cay xang (-26.95,5.95, yaw 290 deg), r=27.6m, 244 diem -> bo sung id=10401."
+1,L4,s04f02,,Pedestrian,VU,TH,2,E5,nang,co,PL,"R-N26-02: bo sot nguoi di bo ao toi canh #10250 (-14.28,9.43), r=17.1m, 16 diem -> bo sung id=10402."
+1,L4,s04f02,,Pedestrian,VU,TH,2,E5,nang,co,PL,"R-N26-02: bo sot nguoi di bo thu 3 tren via he cam08 (-14.71,11.36), r=18.6m, 11 diem -> bo sung id=10403."
+1,L4,s04f02,,Pedestrian,VU,TH,2,E5,nang,co,PL,"R-N26-02: bo sot nguoi di bo ao reu cam08 (-14.99,16.14), r=22.0m, 17 diem -> bo sung id=10404."
+1,L4,s04f02,,Pedestrian,VU,TH,2,E5,nang,co,PL,"R-N26-02: bo sot nguoi di bo ao xam ben phai cam08 (-15.21,17.86), r=23.5m, 14 diem -> bo sung id=10405."
+1,L4,s04f25,,Cyclist,VU,TH,2,E5,nang,co,PL,"R-N26-02: bo sot xe tay ga trang co nguoi lai ngay sau xe thu cam09 (-2.03,14.70), r=14.8m, 202 diem -> bo sung id=10406."
+1,L4,s04f25,,Cyclist,VU,TH,2,E5,nang,co,PL,"R-N26-02: bo sot xe cho hang xanh mu vang ria trai cam09 (-12.60,8.60), r=15.3m, 280 diem -> bo sung id=10407."
+1,L4,s04f26,,Cyclist,VU,TH,2,E5,nang,co,PL,"R-N26-02: bo sot xe tay ga trang co nguoi lai ngay sau xe thu cam09 (-2.61,13.79), r=14.0m, 212 diem -> bo sung id=10408."
+1,L4,s04f31,,Bus,VU,TH,2,E5,chinh,co,PL,"R-N26-02: bo sot xe buyt xanh-trang lan nguoc chieu cam09 (12.50,31.60), r=34.0m, 253 diem -> bo sung id=10409."
+1,L4,s04f32,,Cyclist,VU,TH,2,E5,nang,co,PL,"R-N26-02: bo sot xe tay ga trang sat ben phai xe thu cam07/08 (-5.89,-0.11), r=5.9m, 524 diem -> bo sung id=10410."
+1,L4,s04f36,,Truck,VU,TH,2,E5,nang,co,PL,"R-N26-02: bo sot xe tai FOTON xanh ben xe Jeep #10314 cam03 (4.29,-28.54), r=28.9m, 441 diem -> bo sung id=10411."
