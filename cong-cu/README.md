@@ -10,7 +10,7 @@ Chạy mọi lệnh từ gốc repo. Không phải hồ sơ nộp; hồ sơ nằ
 | `ve_anh_kiem.py` | Vẽ hộp lên camera + BEV để kiểm tay (ảnh để trong `local/`, không commit) |
 | `gom_audit.py` | Gom và soát nhật ký audit |
 | `member_report.py` | Dựng `member_report_v0.md`, `member_report_v1.md` |
-| `de-xuat-luat/` | Đề xuất sửa luật R_TRUNG, R_NGUOC_DAU, kèm kiểm thử, gửi Script lead |
+| `de-xuat-luat/` | Đề xuất sửa luật R_TRUNG, R_NGUOC_DAU, R_MA_DAT, kèm kiểm thử, gửi Script lead |
 
 Gom nhật ký vòng 1 (`ket-qua/audit_log_r1.csv` là tệp dùng chung nên phải đưa vào đầu vào):
 

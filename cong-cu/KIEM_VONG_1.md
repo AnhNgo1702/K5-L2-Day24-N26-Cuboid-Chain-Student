@@ -10,7 +10,7 @@ Người kiểm làm trên **máy của tác giả**. Xong thì Save, xuất sna
 | DU | K1 L2 | DG | 24 | `r1_L2_T` | `r1_L2_K1` |
 | VU | K1 L3 | DU | 6 | `r1_L3_T` | `r1_L3_K1` |
 | TA | K2 L4 | VU | 80 | `r1_L4_K1` | `r1_L4_K2` |
-| TA | K1 L5 | TH | (hỏi TH) | `r1_L5_T` | `r1_L5_K1` |
+| TA | K1 L5 | TH | 5 | `r1_L5_T` | `r1_L5_K1` |
 
 ## Chờ K1 xong
 
@@ -19,7 +19,7 @@ Người kiểm làm trên **máy của tác giả**. Xong thì Save, xuất sna
 | DU | K2 L1 | TA | 28 | `r1_L1_K2` |
 | VU | K2 L2 | DG | 24 | `r1_L2_K2` |
 | TH | K2 L3 | DU | 6 | `r1_L3_K2` |
-| DG | K2 L5 | TH | (hỏi TH) | `r1_L5_K2` |
+| DG | K2 L5 | TH | 5 | `r1_L5_K2` |
 
 ## Cách kiểm
 - Từng hộp: xem Top, Side, Front và ảnh camera, đối chiếu `ket-qua/guideline_v0.md`. Tìm cả vật chưa có hộp.
